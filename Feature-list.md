@@ -23,28 +23,29 @@ also need color key on map to understand gradient/opportunities
 
 * Next feature/request.....Create the same for two other municipalities (District of West Vancouver)
 
-City of North Vancouver
+    City of North Vancouver
 
-District of Squamish
+    District of Squamish
 
-Municipality of Whistler
+    Municipality of Whistler
 
-so another 4
+    so another 4
 
-https://mapping.westvancouver.ca/OD/dbo_OPENDATA_FILES_list.php
+    https://mapping.westvancouver.ca/OD/dbo_OPENDATA_FILES_list.php
 
-https://data.squamish.ca/
+    https://data.squamish.ca/
 
-https://portal-rmow.opendata.arcgis.com/search?tags=property
+    https://portal-rmow.opendata.arcgis.com/search?tags=property
 
-city of north vancouver is request based
+    city of north vancouver is request based
 
-so let me know what you need and I can request it
+    so let me know what you need and I can request it
 
-https://opendata.vancouver.ca/pages/home/
+    https://opendata.vancouver.ca/pages/home/
 
 * the screenshot with woods drive
-its a specific site in the District of North Vancouver that has townhouses (older). I wanted to see how it appeared after your magic
+
+    its a specific site in the District of North Vancouver that has townhouses (older). I wanted to see how it appeared after your magic
 going back to the "next challenge". Assume 150 townhouse sites identified. Identfying whether there are improvements on the site already. What are they?
 perhaps with a dashboard it could bring up a google map with visuals
 
