@@ -55,8 +55,8 @@ perhaps with a dashboard it could bring up a google map with visuals
 
 * ability to search for parcels of a certain size and type. Ie ability to find a townhouse site of a minimum size Or finding land that is subdividable that way
 
-essentially a muncipality has bylaws about minimum lot size
+    essentially a muncipality has bylaws about minimum lot size
 
-Dependent on area, lets say 8000 sf.
+    Dependent on area, lets say 8000 sf.
 
-So if we one could identify lots that were 16000 sf+ and the right zoning, then it could qualify for subdivision/multiple parcels
+    So if we one could identify lots that were 16000 sf+ and the right zoning, then it could qualify for subdivision/multiple parcels
