@@ -60,7 +60,3 @@ perhaps with a dashboard it could bring up a google map with visuals
     Dependent on area, lets say 8000 sf.
 
     So if we one could identify lots that were 16000 sf+ and the right zoning, then it could qualify for subdivision/multiple parcels
-
-* Another feature. Ability to save or shortlist. Scenario: When reviewing sites and looking at more details (ie. google imagery, data about the site etc....if its looks worthy of further investigation...ability to save that site/address/detail in my own account for review later
-
-* The opposite is also true. Ie. Identify a potential site, go into further review (eg. google photo) and see that the site is already being developed/has been assembled, then that site could be removed from consideration.
