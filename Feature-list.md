@@ -64,13 +64,3 @@ perhaps with a dashboard it could bring up a google map with visuals
 * Another feature. Ability to save or shortlist. Scenario: When reviewing sites and looking at more details (ie. google imagery, data about the site etc....if its looks worthy of further investigation...ability to save that site/address/detail in my own account for review later
 
 * The opposite is also true. Ie. Identify a potential site, go into further review (eg. google photo) and see that the site is already being developed/has been assembled, then that site could be removed from consideration.
-
-* New feature request: Ability to upload bulk data (DNV Vacant Land Data as a sample) and do the following
-
-    minimum value proposition- identify all addresses on the map with a unique market (ie. like address pins)
-
-    Ideal value proposition....suck in additional detail for the parcel and store it so it can be referenced (presumably through a dashboard or something)
-
-    perhaps...click on the address pin/parcel....see the street/overhead view (already in planning), review additional detail about the property if available
-
-* New feature request: Ability to make notes on a parcel and save them
