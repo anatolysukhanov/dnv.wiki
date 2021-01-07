@@ -24,29 +24,6 @@
 
     also need color key on map to understand gradient/opportunities
 
-
-* Next feature/request.....Create the same for two other municipalities (District of West Vancouver)
-
-    City of North Vancouver
-
-    District of Squamish
-
-    Municipality of Whistler
-
-    so another 4
-
-    https://mapping.westvancouver.ca/OD/dbo_OPENDATA_FILES_list.php
-
-    https://data.squamish.ca/
-
-    https://portal-rmow.opendata.arcgis.com/search?tags=property
-
-    city of north vancouver is request based
-
-    so let me know what you need and I can request it
-
-    https://opendata.vancouver.ca/pages/home/
-
 * the screenshot with woods drive
 
     its a specific site in the District of North Vancouver that has townhouses (older). I wanted to see how it appeared after your magic
